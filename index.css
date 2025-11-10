@@ -1,0 +1,408 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #e3e6e6;
+}
+
+.header-nav {
+  position: fixed;
+  width: 100%;
+  top: 0px;
+}
+
+.navbar {
+  height: 60px;
+  background-color: #0f1111;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+
+}
+
+.nav-logo {
+  height: 50px;
+  width: 100px;
+}
+
+.logo {
+  height: 100%;
+  width: 100%;
+  background-image: url("logo.jpg");
+  background-size: cover;
+  background-position: center;
+
+}
+
+.boder {
+  border: 1.8px solid transparent;
+}
+
+.boder:hover {
+  border: 1.8px solid white;
+}
+
+/* Search bar */
+.nav-search {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: pink;
+  width: 620px;
+  height: 36px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+}
+.nav-search:hover {
+  border: 2px solid #febd68;
+}
+.Search-select {
+  background-color: #f3f3f3;
+  width: 50px;
+  text-align: center;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border: none;
+}
+.Search-input {
+  width: 100%;
+  font-size: 1rem;
+  border: none;
+  padding: 0 5px;
+}
+.Search-icon {
+  width: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  background-color: #febd68;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  cursor: pointer;
+}
+
+/* Panel */
+.panel {
+  height: 40px;
+  background-color: #222f3d;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.panel-ops {
+  width: 70%;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.panel-ops p {
+  display: inline-block;
+  margin: 0 15px;
+  cursor: pointer;
+}
+.panel-deals {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+
+.menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.menu-icon:hover {
+  opacity: 1;
+  
+}
+
+/* RESPONSIVE  */
+@media (max-width: 850px) {
+  .nav-singin  {
+   display: none;
+  }
+  .nav-return {
+       display: none;
+  }
+  .nav-cart {
+    display: none;
+  }
+  .nav-search {
+    width: 80%;
+    margin-top: 10px;
+  }
+  .menu-icon {
+    display: block;
+  }
+
+  .panel {
+    display: none; /* hidden by default */
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+@media (max-width: 768px) {
+  
+ .nav-adress {
+  display: none;
+ }
+  .nav-search{
+    display: none;
+  }
+ 
+
+  
+}
+
+/*   HERO SECTION */
+.hero-section {
+  height: 500px;
+  background-image: url("hero2.jpg"), url("hero1.jpg");
+  background-position: left center, right center;
+  background-repeat: no-repeat;
+  background-size: 50% 100%, 50% 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.hero-msg {
+  width: 90%;
+  background-color: white;
+  color: black;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+  border-radius: 1rem;
+}
+.hero-msg p {
+  padding: 1rem;
+  
+}
+.hero-msg a {
+  color: #007185;
+  text-decoration: none;
+  padding: 0.34rem;
+}
+
+/* ===================== SHOP SECTION ===================== */
+.shop-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background: linear-gradient(to right, rgb(104, 22, 22), white);
+  padding: 20px 10px;
+}
+.box {
+  height: 400px;
+  width: 23%;
+  background-color: white;
+  padding: 20px 0 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.box:hover {
+  transform: scale(1.03);
+}
+.box-img {
+  height: 330px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.box-contant {
+  margin: 0 0.8rem;
+}
+.box-contant p {
+  color: #007185;
+  cursor: pointer;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  margin-top: 15px;
+}
+.foot-panel1 {
+  background-color: #37475a;
+  color: white;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.foot-panel2 {
+  background-color: #222f3d;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  padding: 30px 0;
+}
+.foot-panel2 ul {
+  list-style: none;
+}
+.foot-panel2 a {
+  color: #dddddd;
+  text-decoration: none;
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+.foot-panel3 {
+  background-color: #222f3d;
+  color: white;
+  border-top: 0.5px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+}
+.logo2 {
+  height: 100px;
+  width: 100px;
+  background-image: url("logo.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.foot-panel4 {
+  height: 80px;
+  background-color: #0f1111;
+  color: white;
+  font-size: 0.8rem;
+  text-align: center;
+  padding-top: 25px;
+}
+.foot-panel4 a {
+  color: white;
+  text-decoration: none;
+}
+.copy-right {
+  padding-top: 5px;
+  font-size: 0.7rem;
+}
+
+/*RESPONSIVE DESIGN */
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .nav-search {
+    width: 450px;
+  }
+  .box {
+    width: 45%;
+  }
+  .hero-section {
+    background-size: cover;
+    background-image: url("hero1.jpg");
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .nav-search {
+    width: 90%;
+    margin-top: 10px;
+  }
+
+  .panel {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .panel-ops {
+    width: 100%;
+    font-size: 0.8rem;
+  }
+
+  .shop-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 80%;
+  }
+
+  .hero-section {
+    height: 300px;
+    background-size: cover;
+  }
+
+  .foot-panel2 {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 10px 0;
+  }
+
+  .nav-logo {
+    width: 80px;
+  }
+
+  .nav-search {
+    width: 95%;
+    flex-direction: row;
+  }
+
+  .Search-select {
+    width: 45px;
+  }
+
+  .panel-ops p {
+    margin: 5px;
+    font-size: 0.75rem;
+  }
+
+  .hero-section {
+    height: 200px;
+  }
+
+  .hero-msg {
+    font-size: 0.75rem;
+  }
+
+  .box {
+    width: 95%;
+    margin-top: 10px;
+  }
+
+  .foot-panel2 a {
+    font-size: 0.75rem;
+  }
+
+  .foot-panel4 {
+    font-size: 0.7rem;
+  }
+}
